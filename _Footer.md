@@ -23,7 +23,9 @@
 > `// Returns true if given card number is valid`
 
 > `bool checkLuhn(const string& cardNo)` 
+
 > `{` 
+
 >  int nDigits = cardNo.length();
 >     int nSum = 0;
 >     for (int i = nDigits - 1; i >= 0; i--) {
