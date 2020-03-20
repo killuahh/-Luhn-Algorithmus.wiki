@@ -27,15 +27,19 @@
 > `{` 
 
 >  int nDigits = cardNo.length();
+
 >     int nSum = 0;
+
 >     for (int i = nDigits - 1; i >= 0; i--) {
 
 >         int d = cardNo[i] - '0';
 
 >         if (i % 2 == 0)
 >             d = d * 2;
+
 >         if (d > 9)
 >             d = d - 9;
+
 >         nSum += d;
 
 >     }
