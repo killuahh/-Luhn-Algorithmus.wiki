@@ -18,12 +18,13 @@
 
 ![](https://github.com/killuahh/-Luhn-Algorithmus/blob/master/gfg2-2-300x101.png)
 
-`using namespace std;` 
-  
-`// Returns true if given card number is valid`
-`bool checkLuhn(const string& cardNo)` 
-`{` 
-    `int nDigits = cardNo.length();` 
+> `using namespace std;` 
+>   
+> `// Returns true if given card number is valid`
+
+> `bool checkLuhn(const string& cardNo)` 
+> `{` 
+>     `int nDigits = cardNo.length();` 
   
     `int nSum = 0, isSecond = false;` 
     for (int i = nDigits - 1; i >= 0; i--) { 
