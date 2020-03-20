@@ -20,12 +20,12 @@
 
 `using namespace std;` 
   
-> // Returns true if given card number is valid 
-bool checkLuhn(const string& cardNo) 
-{ 
-    int nDigits = cardNo.length(); 
+`// Returns true if given card number is valid`
+`bool checkLuhn(const string& cardNo)` 
+`{` 
+    `int nDigits = cardNo.length();` 
   
-    int nSum = 0, isSecond = false; 
+    `int nSum = 0, isSecond = false;` 
     for (int i = nDigits - 1; i >= 0; i--) { 
   
         int d = cardNo[i] - '0'; 
@@ -45,9 +45,11 @@ bool checkLuhn(const string& cardNo)
 } 
   
 // Driver code 
+
 int main() 
 { 
-    string cardNo = "79927398713"; 
+    
+   string cardNo = "79927398713"; 
 
     if (checkLuhn(cardNo)) 
         printf("This is a valid card"); 
