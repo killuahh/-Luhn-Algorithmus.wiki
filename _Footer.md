@@ -20,7 +20,7 @@
 
 `using namespace std;` 
   
-// Returns true if given card number is valid 
+> // Returns true if given card number is valid 
 bool checkLuhn(const string& cardNo) 
 { 
     int nDigits = cardNo.length(); 
