@@ -48,9 +48,12 @@ bool checkLuhn(const string& cardNo)
 int main() 
 { 
     string cardNo = "79927398713"; 
+
     if (checkLuhn(cardNo)) 
         printf("This is a valid card"); 
     else
         printf("This is not a valid card"); 
+
     return 0; 
 }
+
