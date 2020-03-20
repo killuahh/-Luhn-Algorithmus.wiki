@@ -11,4 +11,5 @@
 ![](https://github.com/killuahh/-Luhn-Algorithmus/blob/master/gfg3-3-300x81.png)
 
 **Schritt 3 -** Nehmen Sie nun die Summe aller Ziffern.
+
 ![](https://github.com/killuahh/-Luhn-Algorithmus/blob/master/SummeZiffern.png)
