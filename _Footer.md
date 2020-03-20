@@ -13,3 +13,7 @@
 **Schritt 3 -** Nehmen Sie nun die Summe aller Ziffern.
 
 ![](https://github.com/killuahh/-Luhn-Algorithmus/blob/master/SummeZiffern.png)
+
+**Schritt 4 -** Wenn das Gesamtmodulo 10 gleich 0 ist (wenn die Summe auf Null endet), dann ist die Zahl gemäß der Luhn-Formel gültig; andernfalls ist sie nicht gültig.
+
+![](https://github.com/killuahh/-Luhn-Algorithmus/blob/master/gfg2-2-300x101.png)
